@@ -1,9 +1,8 @@
 # Hari Krishna Kancharla
 
-Independent Researcher | M.S., Northeastern University
+Researcher | M.S., Northeastern University
 
-Research interests: AI systems, LLM inference reliability,
-and model evaluation.
+Research interests: AI systems, LLM inference reliability, and model evaluation.
 
 ### Research
 
